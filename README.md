@@ -172,11 +172,11 @@ after you confirm (`approve_change`). Nothing is applied by the model on its own
 
 ## Permissions
 
-- **deals:full, contacts:full, leads:full, activities:full.** Read and change deals, people, organizations, leads and activities, including notes on them.
-- **users:read and search:read.** Resolve owners to names and find an existing record before creating a new one.
-- **API token.** The do-it-yourself route pastes a personal API token, which carries everything that user can do.
-- **What Sprites asks for.** Pipedrive sign-in for deals, contacts, leads and activities, plus user and search reads. Every write is an approval card, and no Sprites tool deletes anything.
-- **What you skip.** Your personal Pipedrive API token never sits in your AI client’s config.
+- **Personal API token.** Found under Personal preferences, API in Pipedrive. It carries everything that user can do in the account.
+- **Company domain.** Your account’s own subdomain, which every API call is made against.
+- **Visibility settings.** A user only sees the deals and people their Pipedrive visibility group allows.
+- **What Sprites asks for.** Your personal Pipedrive API token, pasted once inside Sprites. Every write is an approval card first, and no Sprites tool deletes anything.
+- **What you skip.** The token is held by Sprites, not pasted into your AI client’s config.
 - **Your AI client never holds a platform credential.** It holds a Sprites OAuth token bound to `https://mcp.sprites.ai/mcp`.
 
 ## Tools
