@@ -1,0 +1,11 @@
+{
+  "name": "pipedrive-mcp-server",
+  "version": "1.1.0",
+  "description": "Pipedrive for marketing agents: deals beside ad spend, CRM writes approved first.",
+  "mcpServers": {
+    "sprites": {
+      "httpUrl": "https://mcp.sprites.ai/mcp",
+      "timeout": 600000
+    }
+  }
+}
