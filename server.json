@@ -3,7 +3,7 @@
   "name": "ai.sprites/pipedrive",
   "title": "Pipedrive by Sprites",
   "description": "Pipedrive for marketing agents: deals beside ad spend, CRM writes approved first.",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/pipedrive",
   "repository": {
     "url": "https://github.com/sprites-ai/pipedrive-mcp-server",
@@ -22,6 +22,17 @@
     {
       "type": "streamable-http",
       "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/pipedrive-mcp-server/releases/download/v1.1.0/pipedrive-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "83c1a330dea60ae93c5143614818e30690bbb7c7019ee0294b09d6a4c51abe96",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }

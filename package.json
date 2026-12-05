@@ -1,0 +1,31 @@
+{
+  "name": "pipedrive-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Pipedrive for marketing agents: deals beside ad spend, CRM writes approved first.",
+  "homepage": "https://www.sprites.ai/mcp/pipedrive",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/pipedrive-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "pipedrive-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}
